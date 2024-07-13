@@ -1,4 +1,5 @@
 _This page is still under development_
+
 At this point, we have a model and a dataset so all that remains is to
 start training. The process of training a deep learning model can be split
 into 3 main peices: the forward pass, the backward pass and the weight update.
