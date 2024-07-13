@@ -1,5 +1,3 @@
-# How it works
-
 Tricycle code centers around objects called `Tensors`. A `Tensor` is a wrapper around a Numpy array that adds some extra features:
 
 ```python
