@@ -28,7 +28,7 @@ print(Softmax()(a)) # Output: Tensor([0.09003057 0.24472848 0.66524094], name=so
 
 With this foundation, we're able to start adding features.
 
-- [Automatic Differentiation](https://github.com/bclarkson-code/Tricycle/wiki/automatic_differentiation)
+- [Automatic Differentiation](https://github.com/bclarkson-code/Tricycle/wiki/Automatic-Differentiation)
 - [Einsum](https://github.com/bclarkson-code/Tricycle/wiki/Einsum)
 - [Building a simple neural network](https://github.com/bclarkson-code/Tricycle/wiki/building-a-simple-neural-network)
 - [Optimisations](https://github.com/bclarkson-code/Tricycle/wiki/optimisations)
