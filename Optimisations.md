@@ -1,5 +1,3 @@
-# Optimisations
-
 Deep learning is famously computationally heavy. If we want to train anything
 in a reasonable amount of time, there are several optimisations we need to make.
 
