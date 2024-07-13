@@ -29,7 +29,7 @@ print(Softmax()(a)) # Output: Tensor([0.09003057 0.24472848 0.66524094], name=so
 With this foundation, we're able to start adding features.
 
 - [Automatic Differentiation](https://github.com/bclarkson-code/Tricycle/wiki/automatic_differentiation)
-- [Einsum](https://github.com/bclarkson-code/Tricycle/wiki/einsum.md)
+- [Einsum](https://github.com/bclarkson-code/Tricycle/wiki/einsum)
   - [Summing along an axis](#summing-along-an-axis)
   - [Sum of an entire tensor](#sum-of-an-entire-tensor)
   - [Transpose](#transpose)
