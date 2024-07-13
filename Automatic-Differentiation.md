@@ -69,3 +69,5 @@ It ends up being a topological sort to figure out which order to traverse the tr
 
 There isn't enough space to explain this properly here so you can find a detailed explanation [here](https://bclarkson-code.com/posts/llm-from-scratch-scalar-autograd/post.html).
 
+Next, we'll add [Einsum](https://github.com/bclarkson-code/Tricycle/wiki/Einsum)
+
