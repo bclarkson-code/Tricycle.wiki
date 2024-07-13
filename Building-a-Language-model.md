@@ -1,5 +1,3 @@
-# Building a Language model
-
 Now that we've got an automatic differentiation engine, we can start actually
 doing things with it. GPT 2 was arguably the first to use the modern stack for
 language generation. Even modern state of the art models like llama3 use the
