@@ -1,5 +1,3 @@
-# Einsum
-
 Tricycle makes use of (in my opinion underutilised) einsum operations.
 Einsum is a generalisation of a large number of matrix operations.
 
@@ -38,19 +36,19 @@ There are only two rules to remember with einsum:
 
 For example:
 
-#### Summing along an axis
+## Summing along an axis
 
 https://github.com/bclarkson-code/Tricycle/assets/57139598/c575c958-19ed-4406-8a1b-d2390663ba96
 
-#### Sum of an entire tensor
+## Sum of an entire tensor
 
 https://github.com/bclarkson-code/Tricycle/assets/57139598/efbb5eaa-656c-40e5-a32d-b0f5e7bd28f5
 
-#### Transpose
+## Transpose
 
 https://github.com/bclarkson-code/Tricycle/assets/57139598/f8b35a6b-f102-44f1-a7cd-b6b2e765f275
 
-#### Matrix multiplication
+## Matrix multiplication
 
 https://github.com/bclarkson-code/Tricycle/assets/57139598/1ed18428-11de-4990-a0f4-12d1310d6898
 
