@@ -3,7 +3,7 @@ doing things with it. GPT 2 was arguably the first to use the modern stack for
 language generation. Even modern state of the art models like llama3 use the
 same basic architecture and training methods, with only a few small tweaks
 (e.g swapping layer norm with rms norm). Because I don't have access to many
-GPUs, we'll be training a smaller (49M parameter) version.
+GPUs, we'll be training the smallest (124M parameter) version.
 
 To build our GPT, we first need to understand its architecture:
 ![GPT](https://github.com/bclarkson-code/Tricycle/assets/57139598/14b16802-2bfd-4d10-99b9-168e5cc6290e)
