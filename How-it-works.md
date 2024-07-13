@@ -28,7 +28,7 @@ print(Softmax()(a)) # Output: Tensor([0.09003057 0.24472848 0.66524094], name=so
 
 From this foundation, we can build all the way up to a large language model as
 follows:
-
+[Automatic Differentiation](https://github.com/bclarkson-code/Tricycle/wiki/automatic_differentiation)
 - [Automatic Differentiation](#docs/automatic_differentiation.md)
 - [Einsum](#docs/einsum.md)
   - [Summing along an axis](#summing-along-an-axis)
