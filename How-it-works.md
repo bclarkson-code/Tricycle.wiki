@@ -33,5 +33,7 @@ With this foundation, we're able to start adding features.
 - [Building a simple neural network](https://github.com/bclarkson-code/Tricycle/wiki/building-a-simple-neural-network)
 - [Optimisations](https://github.com/bclarkson-code/Tricycle/wiki/optimisations)
 - [Building a Language model](https://github.com/bclarkson-code/Tricycle/wiki/building-a-language-model)
+- [Building a Dataset](https://github.com/bclarkson-code/Tricycle/wiki/building-a-dataset)
+- [Training a Language model](https://github.com/bclarkson-code/Tricycle/wiki/training-a-language-model)
 
 
