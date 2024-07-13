@@ -26,7 +26,7 @@ print(Softmax()(a)) # Output: Tensor([0.09003057 0.24472848 0.66524094], name=so
 
 ```
 
-With this foundation, we're able to start adding features.
+But on their own, Tensors are not very useful. To train a language model, we need to add some more features:
 
 - [Automatic Differentiation](https://github.com/bclarkson-code/Tricycle/wiki/Automatic-Differentiation)
 - [Einsum](https://github.com/bclarkson-code/Tricycle/wiki/Einsum)
