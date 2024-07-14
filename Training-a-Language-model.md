@@ -208,7 +208,7 @@ When I ran validation, I also saved some generated text, given some of the valid
 It is generally a good idea to record what is going on during training. An open source tool I like to use for this is [MLFlow](https://mlflow.org/). Whenever we measure something (loss, validation loss, learning rate, sample generated text) we log it to MLFlow to look at later. I expose the MLFlow UI over my local network which lets me monitor training runs on every device on my network.
 
 ## Results
-After 68 hours of training he loss graph looks like this:
+After 68 hours of training the loss graph looks like this:
 ![loss_curve](https://github.com/user-attachments/assets/02e6c7e0-1689-47d2-8718-4764fa97ce21)
 
 The best validation loss was a respectable 3.61 (perplexity of 37.0). The resulting model certainly isn't perfect but it can produce (mostly) coherent english.
