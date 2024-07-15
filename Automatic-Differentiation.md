@@ -3,7 +3,8 @@ When you do some operations on your `Tensor`, Tricycle keeps track of what
 you did and allows you to differentiate the output.
 
 ```python
-x = to_tensor(2)
+from tricycle.tensor import Tensor
+x = Tensor(2)
 
 y = x ** 2 + 3 * x + 4
 print(y) # Output: Tensor(14.0, name=+ 4)
@@ -20,8 +21,8 @@ This works on multidimensional tensors
 import numpy as np
 
 shape = (6,5,4,3,2)
-a = to_tensor(np.random.random(shape))
-b = to_tensor(np.random.random(shape))
+a = Tensor(np.random.random(shape))
+b = Tensor(np.random.random(shape))
 
 c = a * b # elementwise multiply
 
@@ -43,7 +44,7 @@ attention = MultiHeadSelfAttention(
 
 # batch_size, n_tokens, embedding_dim
 shape = (4,32,32)
-input = to_tensor(np.ones(shape), is_batched=True)
+input = Tensor(np.ones(shape), is_batched=True)
 
 output = attention(input)
 output.backward() # differentiate wrt output
