@@ -109,3 +109,5 @@ predicted_labels = np.argmax(y_pred.array, axis=-1)
 accuracy = (predicted_labels == outputs.array).mean()
 print(f"Accuracy: {accuracy:.2f}") # Output: Accuracy: 0.97
 ```
+
+Before we can start building something bigger, we need to [speed things up](https://github.com/bclarkson-code/Tricycle/wiki/optimisations)
