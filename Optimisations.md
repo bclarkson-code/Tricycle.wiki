@@ -12,8 +12,8 @@ We could do it like this:
 
 ```python
 # batch of 1024 64x64 tensors
-inputs = to_tensor(np.ones((1024, 64, 64)))
-weights = to_tensor(np.random.random((64,64)))
+inputs = Tensor(np.ones((1024, 64, 64)))
+weights = Tensor(np.random.random((64,64)))
 
 output = [Einsum('ij,jk->ik')(inp, weights) for inp in inputs]
 # 62.2 ms ± 186 μs per loop (mean ± std. dev. of 7 runs, 10 loops each)
@@ -47,7 +47,7 @@ Numpy library:
 ```
 import numpy as np
 
-tensor = to_tensor([1,2,3])
+tensor = Tensor([1,2,3])
 
 assert tensor.xp == np
 ```
@@ -57,7 +57,7 @@ But if you call `.to_gpu` on a tensor, this is the Cupy library:
 ```
 import cupy as cp
 
-tensor = to_tensor([1,2,3])
+tensor = Tensor([1,2,3])
 
 tensor.to_gpu()
 
@@ -115,7 +115,7 @@ def backward(self, grad: Tensor) -> Tensor:
 
     inner = xp.sum(grad.array * self._out, axis=-1, keepdims=True)
     self._grad = self._out * (grad.array - inner)
-    return to_tensor(
+    return Tensor(
         self._grad,
         is_batched=grad.is_batched,
         requires_grad=grad.requires_grad,
@@ -155,5 +155,6 @@ a household fan on top, I get about 30% better performance.
 
 ![IMG_0713](https://github.com/bclarkson-code/Tricycle/assets/57139598/958f12b4-caaa-4f2a-b9d0-2f5a7fc1e5a5)
 
-Putting all of these things together, Tricycle can train a small language model on shakespeare in ~30 mins. Andrej Karpathy can [do this in pytorch](https://github.com/karpathy/nanoGPT/tree/master) in around 7 minutes on my machine (with a like-for-like config) which, given that the entire Tricycle project is in python, means that Tricycle is surprisingly fast. That said, more work is needed to get the speed up.
+Putting all of these things together, Tricycle can train a small language model on shakespeare in ~9 mins. Andrej Karpathy can [do this in pytorch](https://github.com/karpathy/nanoGPT/tree/master) in around 7 minutes on my machine (with a like-for-like config) which, given that the entire Tricycle project is in python, means that Tricycle is surprisingly fast. That said, more work (e.g 16 bit computation, multi-gpu support etc) is needed to get the speed up.
 
+Now that Tricycle is fast, we can start [building a language model](https://github.com/bclarkson-code/Tricycle/wiki/building-a-language-model)
