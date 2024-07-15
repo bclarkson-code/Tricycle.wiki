@@ -90,3 +90,5 @@ single operations so we'll gather a number of input-label pairs and combine
 them into two arrays, one for inputs and one for outputs. Then we can pass our
 inputs into the model, calculate the loss with the labels, backpropagate and
 update our weights (more on this in a bit).
+
+With this, we have everything we need to [train a language model](https://github.com/bclarkson-code/Tricycle/wiki/training-a-language-model)
