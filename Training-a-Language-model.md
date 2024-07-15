@@ -114,7 +114,7 @@ For language models, the industry has mostly coalesced around a short period of 
 I ~~stole~~ took the starting learning rate, final learning rate, and warmup proportion from Andrej Karpathy's [llm.c](https://github.com/karpathy/llm.c/tree/master). If I had more resources, it might have been worth doing some exploration for parameters that work well for my particular setup, but unfortunately, my time on this earth is limited, and I don't have many GPUs.
 
 ## Number of steps
-How much data should we train with? In the original GPT-2 paper, they say that their model was trained on 8 million documents. In Fineweb, each document has on the order of 1000 tokens on average (to the nearest power of 10). This gives us a (very) rough estimate of $$8 \times 10^6 \times 1000 \approx 10^10$$ tokens. This is ~10Bn tokens.
+How much data should we train with? In the original GPT-2 paper, they say that their model was trained on 8 million documents. In Fineweb, each document has on the order of 1000 tokens on average (to the nearest power of 10). This gives us a (very) rough estimate of $8 \times 10^6 \times 1000 \approx 10^10$ tokens. This is ~10Bn tokens.
 
 However, since GPT-2 came out, the [Chinchilla](https://arxiv.org/abs/2203.15556) paper came out, which suggests that we should use significantly fewer tokens. In their paper, they present 3 different methods for determining the number of tokens you need for a model. Method 3, which was the main focus of the paper, has been shown to have [some issues](https://arxiv.org/abs/2404.10102). Instead, I prefer method 2. 
 
