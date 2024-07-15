@@ -274,3 +274,5 @@ embedding into a `1 x vocab_size` vector. We can treat each of these outputs
 as a probability distribution over all tokens where larger numbers mean that
 the model thinks a token is more likely to come next and smaller numbers mean
 that the model thinks a token is less likely to come next.
+
+Before we can start training it, we need a [dataset](https://github.com/bclarkson-code/Tricycle/wiki/building-a-dataset)
