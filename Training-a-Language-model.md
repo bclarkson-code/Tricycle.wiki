@@ -122,7 +122,7 @@ For method 2, the authors train a large number of transformers but fix the numbe
 
 They find that, for a fixed number of FLOPS, there is an optimal number of tokens to train with. They don't actually give the formula for calculating this, but they do give us a table of values which I've used to estimate the parameters they omitted.
 
-Working through the maths (and estimating FLOPS to be $$6\times \texttt{parameters} \times \texttt{tokens}$$), I reverse-engineered their calculation to be roughly:
+Working through the maths, I reverse-engineered their calculation to be roughly:
 
 $$\texttt{tokens} = 8.629\times\texttt{parameters}^{1.0409}$$
 
