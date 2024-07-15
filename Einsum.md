@@ -91,3 +91,4 @@ derivative = Einsum('zxTb,zxTW->bW')(inputs, grad)
 This little trick significantly simplifies code, as well as reducing the
 amount of maths I had to do to implement different operations.
 
+This is all we need to [build a simple neural network](https://github.com/bclarkson-code/Tricycle/wiki/building-a-simple-neural-network)
