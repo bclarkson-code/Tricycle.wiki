@@ -11,7 +11,7 @@ This means that each input token has a corresponding array in the output. Becaus
 
 If we had a fully trained model, we could simply choose the largest value in each of these arrays and generate a prediction for the next token. In fact, we only really care about the prediction for the final token (because all of the other predictions correspond to tokens that we already know the correct value for because we passed them into the model).
 
-This means that we can select the token that has the highest score from the final array in the output, append it to our input tokens, and repeat. This is how we generate new text with a language model! It is also why models like ChatGPT, Claude, and Gemini (if any recruiters from OpenAI, Anthropic, and DeepMind are reading, I'm open to opportunities, so HMU) produce outputs word-by-word. They can only generate outputs a single token at a time.
+This means that we can select the token that has the highest score from the final array in the output, append it to our input tokens, and repeat. This is how we generate new text with a language model! It is also why models like ChatGPT, Claude, Llama and Gemini (if any recruiters from OpenAI, Anthropic, Meta or DeepMind are reading, HMU) produce outputs word-by-word. They can only generate outputs a single token at a time.
 
 ## Backward pass
 Generating text from a language model is great, but it isn't very helpful if the model isn't trained. For this, we need to figure out how to adjust the model weights to produce the outputs that we want.
