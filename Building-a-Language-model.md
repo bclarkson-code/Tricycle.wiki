@@ -82,6 +82,10 @@ important to frequently rescale embeddings throughout the model. You'll
 notice that the embeddings are normalised before being passed through each
 sub-block. In GPT-2, this is done with a [layer norm](https://github.com/bclarkson-code/Tricycle/blob/4b29bc63ec81dc22d3ff1194818e0bd2e6c095ed/src/tricycle/layers.py#L153).
 
+Note: in the original GPT-2, they put their layer norms after their transformer 
+blocks but researchers have since found that butting them before results in more 
+stable training so that's what I've done.
+
 ## Attention Block
 
 If you have heard anything about transformers, it is probably that they use
