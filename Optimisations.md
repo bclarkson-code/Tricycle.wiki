@@ -106,9 +106,9 @@ values.
 For more complex operations like `Softmax`, this quickly adds up. However,
 we can avoid a lot of this overhead by pre-computing the combined derivative.
 In the case of `Softmax` (see above), we could have built it entirely out of
-low level Tricycle operations and this does work. When you sit down and work
-out the derivative for softmax manually, it turns out to be pretty simple:
-
+low level Tricycle operations and this does work, but is slow and memory 
+intensive. Instead, we can figure out the derivative manually and get rid 
+of the intermediate steps, saving memory and increasing speed.
 ```python
 def backward(self, grad: Tensor) -> Tensor:
     xp = grad.xp
