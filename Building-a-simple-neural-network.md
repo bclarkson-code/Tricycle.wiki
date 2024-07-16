@@ -3,8 +3,9 @@ We can start with a [`Dense` Layer](https://github.com/bclarkson-code/Tricycle/b
 
 ```python
 from tricycle.layers import Dense
+from tricycle.tensor import Tensor
 
-x = to_tensor([1,2,3])
+x = Tensor([1,2,3])
 layer = Dense(from_size=3, to_size=1)
 
 print(layer(x)) # Output: Tensor([-2.238703], name=dense)
@@ -17,7 +18,7 @@ Tricycle has a few [non-linearities](https://github.com/bclarkson-code/Tricycle/
 ```python
 from tricycle.activation import ReLU
 
-x = to_tensor([-1, 0, 1])
+x = Tensor([-1, 0, 1])
 activation_fn = ReLU()
 
 print(activation_fn(x)) # Output: Tensor([0. 0. 1.], name=> 0)
@@ -28,8 +29,8 @@ We also need a loss function. We're predicting a category so we can use CrossEnt
 ```python
 from tricycle.loss import CrossEntropy
 
-label = to_tensor([0, 1, 2], dtype=int)
-predicted = to_tensor([[0,0,1], [0,0,1], [0,0,1]])
+label = Tensor([0, 1, 2], dtype=int)
+predicted = Tensor([[0,0,1], [0,0,1], [0,0,1]])
 loss = CrossEntropy()
 
 print(loss(label, predicted)) # Output: Tensor(1.2181114, name=cross_entropy)
@@ -53,7 +54,7 @@ model = Sequential(layer_1, relu, layer_2)
 optimiser = StochasticGradientDescent(learning_rate=1e-1)
 
 # do a forward and backward pass
-x = to_tensor([1,2,3,4])
+x = Tensor([1,2,3,4])
 out = model(x)
 out.backward()
 
@@ -79,10 +80,10 @@ N_STEPS = 1000
 
 np.random.seed(42)
 X, y = load_iris(return_X_y=True)
-inputs = to_tensor(X, is_batched=True)
+inputs = Tensor(X, is_batched=True)
 
 # The class labels need to be ints for cross entropy
-outputs = to_tensor(y, is_batched=True, dtype=int)
+outputs = Tensor(y, is_batched=True, dtype=int)
 
 # create a model
 layer_1 = Dense(4, 16)
