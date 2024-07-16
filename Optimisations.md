@@ -146,8 +146,8 @@ you can do something called the `log-sum-exp` trick to simplify the expression
 and cut down on the computations needed.
 
 There are several examples of this in Tricycle. One nice thing about
-calculating all the derivatives by hand is that it is makes applying
-mathematical optimisations easy. 
+calculating all the derivatives by hand instead of using a compiler is that 
+it is makes applying mathematical optimisations easy. 
 
 ### Hardware optimisations
 
