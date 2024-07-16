@@ -64,13 +64,7 @@ After doing this for a while, when we put in an output, our model _should_ outpu
 
 For training GPT-2, we use an improved version of backpropagation called the [AdamW](https://github.com/bclarkson-code/Tricycle/blob/main/src/tricycle/optimisers.py#L85) optimizer, but the core of the algorithm remains the same. If you read through the code, you'll find that AdamW just adds some extra terms that correct a few issues with basic backpropagation (also known as [Stochastic Gradient Descent](https://github.com/bclarkson-code/Tricycle/blob/main/src/tricycle/optimisers.py#L16)).
 
-We don't need to update the weights for every forward and backward pass, and we usually don't want to. Instead, if we put many datapoints into the model and average the gradients from each of them, we get much better performance. There is a trade-off here, however. More datapoints give better performance but only to a point. Fewer datapoints give worse estimates and are a bit slower (updating weights takes time after all) but can function as a regularizer (which can improve performance in some cases). The exact number of forward and backward passes will depend on your model and dataset, but for GPT-2, OpenAI said that they used ~500k tokens for each batch (group of datapoints).
-
-Given that each input contains 1024 tokens, we get:
-
-$$500,000 / 1024 \approx 488$$
-
-Given that using powers of 2 is common in deep learning because it makes distributing workloads (both across devices and on a single GPU) easier, I'm assuming that they actually used $512 = 2^9$ datapoints for each data update.
+We don't need to update the weights for every forward and backward pass, and we usually don't want to. Instead, if we put many datapoints into the model and average the gradients from each of them, we get much better performance. There is a trade-off here, however. More datapoints give better performance but only to a point. Fewer datapoints give worse estimates and are a bit slower (updating weights takes time after all) but can function as a regularizer (which can improve performance in some cases). The exact number of forward and backward passes will depend on your model and dataset, but for GPT-2, OpenAI said that they used a batch size of 512.
 
 ## Batching
 As mentioned previously, training is faster for our model if we pass multiple datapoints through our model at once. However, for GPT-2 (124M), the amount of memory needed for a forward and backward pass is pretty big. After some experimentation, I found that the largest number of datapoints I can pass through at the same time (called the mini-batch size) on my RTX 3090 is 4. 
