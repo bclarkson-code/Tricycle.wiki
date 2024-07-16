@@ -44,7 +44,7 @@ and avoids me needing to write CUDA kernels, for now).
 Every tensor in tricycle has an `.xp` method. By default, this is just the
 Numpy library:
 
-```
+```python
 import numpy as np
 
 tensor = Tensor([1,2,3])
@@ -54,7 +54,7 @@ assert tensor.xp == np
 
 But if you call `.to_gpu` on a tensor, this is the Cupy library:
 
-```
+```python
 import cupy as cp
 
 tensor = Tensor([1,2,3])
