@@ -10,8 +10,9 @@ For example, you can define the transpose of a 2d tensor as follows:
 
 ```python
 from tricycle.einsum import Einsum
+from tricycle.tensor import Tensor
 
-a = to_tensor([[1,2],[3,4]])
+a = Tensor([[1,2],[3,4]])
 print(Einsum("ij->ji")(a)) # Output: Tensor([[1. 3.], [2. 4.]], name=einsum ij->ji)
 ```
 
@@ -30,7 +31,7 @@ There are only two rules to remember with einsum:
   along that axis
 
   ```python
-  b = to_tensor([[5,6],[7,8])
+  b = Tensor([[5,6],[7,8])
   print(Einsum("ij,jk->ik")(a,b)) # Tensor([[19. 22.], [43. 50.]], name=einsum ij,jk->ik)
   ```
 
@@ -68,7 +69,7 @@ For example, the derivative of a transpose works like this:
 y = Einsum('ij->ji')(a)
 
 # swap the input with the current grad (a grid of ones in this case)
-grad = to_tensor(np.ones_like(y))
+grad = Tensor(np.ones_like(y))
 
 # swap the indices
 derivative = Einsum('ji->ij')(grad)
@@ -78,8 +79,8 @@ And for a more complex operation (a dense layer on a 4d input) like this:
 
 ```python
 # forward operation
-input = to_tensor(np.random.random((5, 4, 3, 2)))
-weights = to_tensor(np.random.random((3,6)))
+input = Tensor(np.random.random((5, 4, 3, 2)))
+weights = Tensor(np.random.random((3,6)))
 y = Einsum('zxTb,bW->zxTW')(inputs, weights)
 
 grad = to_tensor(np.ones_like(y))
