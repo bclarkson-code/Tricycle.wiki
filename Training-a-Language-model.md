@@ -136,9 +136,10 @@ It is generally a good idea to record what is going on during training. An open-
 
 ## Results
 After 68 hours of training, the loss graph looks like this:
-![loss_curve](https://github.com/user-attachments/assets/02e6c7e0-1689-47d2-8718-4764fa97ce21)
 
-The best validation loss was a respectable 3.61 (perplexity of 37.0). The resulting model certainly isn't perfect, but it can produce (mostly) coherent English.
+![loss_curve](https://github.com/user-attachments/assets/67d2d06f-2226-448d-8c71-eb4267d33285)
+
+The best validation loss was a respectable 3.61 (PPL 37.0). The resulting model certainly isn't perfect, but it can produce (mostly) coherent English.
 
 Given the prompt "Here is my favorite limerick: there once was a man from Nantucket", it responded:
 
@@ -146,4 +147,6 @@ Given the prompt "Here is my favorite limerick: there once was a man from Nantuc
 > Like that character.
 > All of our stories go out of our mouths.
 
-More work is clearly needed, but for a language model built completely from scratch, I'd argue that this is not bad!
+More work is clearly needed, but for a language model built completely from scratch on a single GPU, I'd argue that this is not bad!
+
+The only thing stopping Tricycle from training an actual large language model is multi-gpu support (in development) and access to more GPUs.
