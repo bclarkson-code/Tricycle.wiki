@@ -145,6 +145,10 @@ applying the cross entropy operation but, if you do a bit of algebra,
 you can do something called the `log-sum-exp` trick to simplify the expression
 and cut down on the computations needed.
 
+There are several examples of this in Tricycle. One nice thing about
+calculating all the derivatives by hand is that it is makes applying
+mathematical optimisations easy. 
+
 ### Hardware optimisations
 
 As mentioned above, the GPU computation was performed on an NVIDIA RTX 3090.
