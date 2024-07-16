@@ -155,6 +155,6 @@ a household fan on top, I get about 30% better performance.
 
 ![IMG_0713](https://github.com/bclarkson-code/Tricycle/assets/57139598/958f12b4-caaa-4f2a-b9d0-2f5a7fc1e5a5)
 
-Putting all of these things together, Tricycle can train a small language model on shakespeare in ~9 mins. Andrej Karpathy can [do this in pytorch](https://github.com/karpathy/nanoGPT/tree/master) in around 7 minutes on my machine (with a like-for-like config) which, given that the entire Tricycle project is in python, means that Tricycle is surprisingly fast. That said, more work (e.g 16 bit computation, multi-gpu support etc) is needed to get the speed up.
+Putting all of these things together, Tricycle can train a small language model on shakespeare in ~9 mins. Andrej Karpathy can [do this in pytorch](https://github.com/karpathy/nanoGPT/tree/master) in around 7 minutes on my machine (with a like-for-like config) which, given that the entire Tricycle project is in python, means that Tricycle is surprisingly fast. That said, more work (e.g 16 bit computation, multi-gpu support etc) is needed to get the speed up even further.
 
 Now that Tricycle is fast, we can start [building a language model](https://github.com/bclarkson-code/Tricycle/wiki/building-a-language-model)
