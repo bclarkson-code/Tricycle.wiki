@@ -46,9 +46,9 @@ For our example above, this would be:
 
 $$\left ( \frac{x}{10} + \frac{3}{4}\sin(3x+3y), \frac{y}{10} + \frac{3}{4}\sin(3x+3y) \right )$$
 
-This also means that, if we want to reduce the output of our function, we can adjust all of our inputs as follows:
+This also means that, if we want to reduce the output of our function, we can adjust all of our weights as follows:
 
-$$x_i \rightarrow x_i - \lambda \frac{\partial f}{\partial x_i}$$
+$$x_i \rightarrow w_i - \lambda \frac{\partial f}{\partial w_i}$$
 
 Where $\lambda$ is a small number called the learning rate.
 
